@@ -1,3 +1,4 @@
+import { createRoute } from '@tanstack/react-router'
 import logo from './logo.svg'
 
 function App() {
@@ -34,3 +35,4 @@ function App() {
 }
 
 export default App
+
